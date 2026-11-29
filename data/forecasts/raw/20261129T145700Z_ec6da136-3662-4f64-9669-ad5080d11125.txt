@@ -1,0 +1,342 @@
+
+000
+FZUS51 KLWX 291457
+CWFLWX
+
+Coastal Waters Forecast
+National Weather Service Baltimore MD/Washington DC
+957 AM EST Sun Nov 29 2026
+
+Tidal Potomac River and Maryland portion of Chesapeake Bay.
+
+Forecasts of wave heights do not include effects of wind direction
+relative to tidal currents. Expect higher waves when winds are
+blowing against the tidal flow.  Waves flat where waters are iced over.
+
+ANZ500-292100-
+957 AM EST Sun Nov 29 2026
+
+.SYNOPSIS FOR THE TIDAL POTOMAC AND MD PORTION OF THE CHESAPEAKE BAY...
+
+Weak high pressure builds over the eastern U.S. late today before 
+the next cold front crosses the waters by early Monday. Gale 
+conditions are possible Monday morning into early Monday afternoon. 
+ Additional Small Craft Advisories may be needed Monday night. 
+
+$$
+
+ANZ535-292100-
+Tidal Potomac from Key Bridge to Indian Head-
+957 AM EST Sun Nov 29 2026
+
+...SMALL CRAFT ADVISORY IN EFFECT FROM 4 PM EST THIS AFTERNOON
+THROUGH MONDAY MORNING...
+...GALE WATCH IN EFFECT FROM MONDAY MORNING THROUGH MONDAY
+AFTERNOON...
+
+.REST OF TODAY...S winds 5 to 10 kt. Gusts up to 20 kt this
+afternoon. Waves 1 ft. 
+.TONIGHT...S winds 5 to 10 kt with gusts to 20 kt. Waves 1 ft. Rain.
+.MON...W winds 15 to 20 kt with gusts to 35 kt... becoming NW with
+gusts to 35 kt in the afternoon. Waves 2 ft. 
+.MON NIGHT...NW winds 10 kt with gusts to 20 kt. Waves 1 ft. 
+.TUE...NW winds 5 to 10 kt. Waves 1 ft. 
+.TUE NIGHT...S winds around 5 kt. Waves 1 ft or less. 
+.WED...S winds around 5 kt. Waves 1 ft or less. 
+.THU...SW winds around 5 kt. Waves 1 ft or less.  
+
+$$
+
+ANZ536-292100-
+Tidal Potomac from Indian Head to Cobb Island-
+957 AM EST Sun Nov 29 2026
+
+...SMALL CRAFT ADVISORY IN EFFECT FROM 4 PM EST THIS AFTERNOON
+THROUGH MONDAY AFTERNOON...
+
+.REST OF TODAY...S winds 5 to 10 kt. Waves 1 ft. 
+.TONIGHT...S winds 10 to 15 kt with gusts to 20 kt. Waves 1 to 2 ft.
+Rain.
+.MON...W winds 15 to 20 kt with gusts to 35 kt... becoming NW with
+gusts to 35 kt in the afternoon. Waves 2 to 3 ft. 
+.MON NIGHT...NW winds 10 kt with gusts to 20 kt. Waves 1 ft. 
+.TUE...N winds 5 to 10 kt. Waves 1 ft. 
+.TUE NIGHT...S winds around 5 kt. Waves 1 ft or less. 
+.WED...S winds around 5 kt. Waves 1 ft. 
+.THU...SW winds around 5 kt. Waves 1 ft.  
+
+$$
+
+ANZ537-292100-
+Tidal Potomac from Cobb Island to Smith Point-
+957 AM EST Sun Nov 29 2026
+
+...SMALL CRAFT ADVISORY IN EFFECT FROM 4 PM EST THIS AFTERNOON
+THROUGH MONDAY AFTERNOON...
+
+.REST OF TODAY...SE winds 5 to 10 kt. Waves 1 ft or less. 
+.TONIGHT...S winds 10 to 15 kt with gusts to 20 kt. Waves 2 ft.
+Rain.
+.MON...SW winds 15 to 20 kt with gusts to 35 kt... becoming NW with
+gusts to 35 kt in the afternoon. Waves 3 ft. 
+.MON NIGHT...NW winds 10 to 15 kt with gusts to 20 kt. Waves 2 ft. 
+.TUE...N winds 10 to 15 kt with gusts to 20 kt... diminishing to
+around 5 kt in the afternoon. Waves 1 to 2 ft. 
+.TUE NIGHT...SW winds around 5 kt. Waves flat. 
+.WED...S winds 5 kt. Waves flat. 
+.THU...SW winds around 5 kt. Waves flat.  
+
+$$
+
+ANZ530-292100-
+Chesapeake Bay north of Pooles Island-
+957 AM EST Sun Nov 29 2026
+
+...SMALL CRAFT ADVISORY IN EFFECT FROM 4 PM EST THIS AFTERNOON
+THROUGH MONDAY MORNING...
+...GALE WATCH IN EFFECT FROM MONDAY MORNING THROUGH MONDAY
+AFTERNOON...
+
+.REST OF TODAY...S winds 5 to 10 kt. Waves 1 ft or less. 
+.TONIGHT...S winds 15 to 20 kt with gusts to 25 kt. Waves 1 ft.
+Rain.
+.MON...SW winds 15 to 20 kt with gusts to 35 kt... becoming NW with
+gusts to 35 kt in the afternoon. Waves 2 ft. 
+.MON NIGHT...NW winds 10 to 15 kt with gusts to 20 kt. Waves 1 to
+2 ft. 
+.TUE...NW winds 5 to 10 kt. Waves 1 ft or less. 
+.TUE NIGHT...SW winds around 5 kt. Waves flat. 
+.WED...S winds around 5 kt. Waves 1 ft or less. 
+.THU...SW winds around 5 kt. Waves flat.  
+
+$$
+
+ANZ531-292100-
+Chesapeake Bay from Pooles Island to Sandy Point-
+957 AM EST Sun Nov 29 2026
+
+...SMALL CRAFT ADVISORY IN EFFECT FROM 4 PM EST THIS AFTERNOON
+THROUGH MONDAY MORNING...
+...GALE WATCH IN EFFECT FROM MONDAY MORNING THROUGH MONDAY
+AFTERNOON...
+
+.REST OF TODAY...S winds 5 to 10 kt...becoming SE 15 kt with gusts
+to 20 kt late. Waves 1 ft or less. 
+.TONIGHT...S winds 15 to 20 kt with gusts to 25 kt. Waves 3 ft.
+Rain.
+.MON...SW winds 20 to 25 kt with gusts to 35 kt... becoming NW with
+gusts to 35 kt in the afternoon. Waves 3 ft. 
+.MON NIGHT...NW winds 10 to 15 kt with gusts to 25 kt. Waves 2 to
+3 ft. 
+.TUE...NW winds 5 to 10 kt. Waves 1 to 2 ft. 
+.TUE NIGHT...SW winds around 5 kt. Waves flat. 
+.WED...S winds 5 to 10 kt. Waves 1 ft or less. 
+.THU...SW winds 5 kt. Waves less than 1 ft.  
+
+$$
+
+ANZ538-292100-
+Patapsco River including Baltimore Harbor-
+957 AM EST Sun Nov 29 2026
+
+...SMALL CRAFT ADVISORY IN EFFECT FROM 4 PM EST THIS AFTERNOON
+THROUGH MONDAY MORNING...
+...GALE WATCH IN EFFECT FROM MONDAY MORNING THROUGH MONDAY
+AFTERNOON...
+
+.REST OF TODAY...S winds 5 to 10 kt. Gusts up to 20 kt this
+afternoon. Waves 1 ft or less. 
+.TONIGHT...S winds 10 to 15 kt with gusts to 20 kt. Waves 1 ft.
+Rain.
+.MON...SW winds 15 to 20 kt with gusts to 30 kt... becoming NW with
+gusts to 30 kt in the afternoon. Waves 2 ft. 
+.MON NIGHT...NW winds 10 to 15 kt with gusts to 20 kt. Waves 1 to
+2 ft. 
+.TUE...NW winds 5 to 10 kt. Waves 1 ft or less. 
+.TUE NIGHT...Light winds. Waves flat. 
+.WED...S winds around 5 kt. Waves flat. 
+.THU...SW winds around 5 kt. Waves flat.  
+
+$$
+
+ANZ539-292100-
+Chester River to Queenstown MD-
+957 AM EST Sun Nov 29 2026
+
+...SMALL CRAFT ADVISORY IN EFFECT FROM 4 PM EST THIS AFTERNOON
+THROUGH MONDAY MORNING...
+...GALE WATCH IN EFFECT FROM MONDAY MORNING THROUGH MONDAY
+AFTERNOON...
+
+.REST OF TODAY...S winds 5 to 10 kt. Waves 1 ft or less. 
+.TONIGHT...S winds 15 to 20 kt with gusts to 25 kt. Waves 2 ft.
+Rain.
+.MON...SW winds 15 to 20 kt with gusts to 25 kt... becoming NW with
+gusts to 30 kt late. Waves 3 ft. 
+.MON NIGHT...NW winds 15 kt with gusts to 20 kt. Waves 2 to 3 ft. 
+.TUE...NW winds 5 to 10 kt. Waves 1 to 2 ft. 
+.TUE NIGHT...SW winds around 5 kt. Waves flat. 
+.WED...S winds 5 kt. Waves less than 1 ft. 
+.THU...SW winds 5 kt. Waves flat.  
+
+$$
+
+ANZ532-292100-
+Chesapeake Bay from Sandy Point to North Beach-
+957 AM EST Sun Nov 29 2026
+
+...SMALL CRAFT ADVISORY IN EFFECT FROM 4 PM EST THIS AFTERNOON
+THROUGH MONDAY MORNING...
+...GALE WATCH IN EFFECT FROM MONDAY MORNING THROUGH MONDAY
+AFTERNOON...
+
+.REST OF TODAY...S winds 5 to 10 kt...increasing to 15 kt with gusts
+to 20 kt late. Waves 1 ft or less...building to 2 ft late. 
+.TONIGHT...S winds 15 to 20 kt with gusts to 25 kt. Waves 3 ft.
+Rain.
+.MON...SW winds 20 to 25 kt with gusts to 35 kt... becoming NW with
+gusts to 35 kt in the afternoon. Waves 3 ft. 
+.MON NIGHT...NW winds 10 to 15 kt with gusts to 20 kt. Waves 2 ft. 
+.TUE...NW winds 10 to 15 kt. Waves 1 ft. 
+.TUE NIGHT...SW winds around 5 kt. Waves flat. 
+.WED...S winds 5 to 10 kt. Waves 1 ft. 
+.THU...SW winds 5 kt. Waves less than 1 ft.  
+
+$$
+
+ANZ540-292100-
+Eastern Bay-
+957 AM EST Sun Nov 29 2026
+
+...SMALL CRAFT ADVISORY IN EFFECT FROM 4 PM EST THIS AFTERNOON
+THROUGH MONDAY MORNING...
+...GALE WATCH IN EFFECT FROM MONDAY MORNING THROUGH MONDAY
+AFTERNOON...
+
+.REST OF TODAY...S winds 5 to 10 kt...increasing to 15 kt with gusts
+to 20 kt late. Waves 1 ft or less. 
+.TONIGHT...S winds 15 to 20 kt with gusts to 25 kt. Waves 2 ft.
+Rain.
+.MON...SW winds 20 to 25 kt with gusts to 35 kt... becoming NW with
+gusts to 35 kt in the afternoon. Waves 2 to 3 ft. 
+.MON NIGHT...NW winds 15 kt with gusts to 20 kt. Waves 2 ft. 
+.TUE...NW winds 10 to 15 kt...diminishing to around 5 kt in the
+afternoon. Waves 1 ft. 
+.TUE NIGHT...SW winds around 5 kt. Waves flat. 
+.WED...S winds 5 to 10 kt. Waves 1 ft or less. 
+.THU...SW winds 5 kt. Waves flat.  
+
+$$
+
+ANZ533-292100-
+Chesapeake Bay from North Beach to Drum Point-
+957 AM EST Sun Nov 29 2026
+
+...SMALL CRAFT ADVISORY IN EFFECT FROM 4 PM EST THIS AFTERNOON
+THROUGH MONDAY MORNING...
+...GALE WATCH IN EFFECT FROM MONDAY MORNING THROUGH MONDAY
+AFTERNOON...
+
+.REST OF TODAY...S winds 5 to 10 kt...increasing to 15 kt with gusts
+to 20 kt late. Waves 1 ft or less...building to 2 ft late. 
+.TONIGHT...S winds 15 to 20 kt with gusts to 25 kt. Waves 3 ft.
+Rain.
+.MON...SW winds 20 to 25 kt with gusts to 40 kt... becoming NW with
+gusts to 35 kt in the afternoon. Waves 3 ft. 
+.MON NIGHT...NW winds 10 to 15 kt with gusts to 25 kt. Waves 2 to
+3 ft. 
+.TUE...N winds 10 to 15 kt. Gusts up to 20 kt in the morning. Waves
+1 to 2 ft. 
+.TUE NIGHT...SW winds around 5 kt. Waves flat. 
+.WED...S winds 5 to 10 kt. Waves 1 ft. 
+.THU...SW winds 5 to 10 kt. Waves 1 ft or less.  
+
+$$
+
+ANZ541-292100-
+Choptank River to Cambridge MD and the Little Choptank River-
+957 AM EST Sun Nov 29 2026
+
+...SMALL CRAFT ADVISORY IN EFFECT FROM 4 PM EST THIS AFTERNOON
+THROUGH MONDAY MORNING...
+...GALE WATCH IN EFFECT FROM MONDAY MORNING THROUGH MONDAY
+AFTERNOON...
+
+.REST OF TODAY...S winds 5 to 10 kt...increasing to 15 kt with gusts
+to 20 kt late. Waves 1 ft or less. 
+.TONIGHT...S winds 15 to 20 kt with gusts to 25 kt. Waves 2 ft.
+Rain.
+.MON...SW winds 20 to 25 kt with gusts to 35 kt... becoming NW with
+gusts to 35 kt in the afternoon. Waves 3 ft. 
+.MON NIGHT...NW winds 15 to 20 kt with gusts to 25 kt. Waves 2 ft. 
+.TUE...N winds 10 to 15 kt. Gusts up to 20 kt in the morning. Waves
+1 to 2 ft. 
+.TUE NIGHT...SW winds around 5 kt. Waves flat. 
+.WED...S winds 5 to 10 kt. Waves 1 ft or less. 
+.THU...SW winds 5 kt. Waves less than 1 ft.  
+
+$$
+
+ANZ542-292100-
+Patuxent River to Broomes Island MD-
+957 AM EST Sun Nov 29 2026
+
+...SMALL CRAFT ADVISORY IN EFFECT FROM 4 PM EST THIS AFTERNOON
+THROUGH MONDAY AFTERNOON...
+
+.REST OF TODAY...S winds 5 to 10 kt. Waves 1 ft. 
+.TONIGHT...S winds 10 to 15 kt with gusts to 20 kt. Waves 1 ft.
+Rain.
+.MON...SW winds 15 to 20 kt...becoming NW in the afternoon. Gusts up
+to 30 kt. Waves 1 to 2 ft. 
+.MON NIGHT...NW winds 10 to 15 kt with gusts to 20 kt. Waves 1 ft. 
+.TUE...N winds 5 to 10 kt. Waves 1 ft. 
+.TUE NIGHT...SE winds around 5 kt. Waves flat. 
+.WED...S winds around 5 kt. Waves 1 ft. 
+.THU...SW winds 5 kt. Waves less than 1 ft.  
+
+$$
+
+ANZ534-292100-
+Chesapeake Bay from Drum Point to Smith Point-
+957 AM EST Sun Nov 29 2026
+
+...SMALL CRAFT ADVISORY IN EFFECT FROM 4 PM EST THIS AFTERNOON
+THROUGH MONDAY AFTERNOON...
+
+.REST OF TODAY...S winds 10 to 15 kt. Gusts up to 20 kt this
+afternoon. Waves 1 to 2 ft. 
+.TONIGHT...S winds 15 to 20 kt with gusts to 25 kt. Waves 3 ft.
+Rain.
+.MON...SW winds 15 to 20 kt with gusts to 35 kt... becoming NW with
+gusts to 30 kt in the afternoon. Waves 4 ft. A chance of rain. 
+.MON NIGHT...NW winds 15 to 20 kt with gusts to 25 kt. Waves 3 ft. 
+.TUE...N winds 10 to 15 kt. Gusts up to 20 kt in the morning. Waves
+2 to 3 ft. 
+.TUE NIGHT...SE winds around 5 kt. Waves 1 ft or less.
+.WED...S winds 5 to 10 kt. Waves 1 ft. 
+.THU...SW winds 5 to 10 kt. Waves 1 ft.  
+
+$$
+
+ANZ543-292100-
+Tangier Sound and the inland waters surrounding Bloodsworth Island-
+957 AM EST Sun Nov 29 2026
+
+...SMALL CRAFT ADVISORY IN EFFECT FROM 4 PM EST THIS AFTERNOON
+THROUGH MONDAY AFTERNOON...
+
+.REST OF TODAY...S winds 10 to 15 kt. Waves 1 ft or less. 
+.TONIGHT...S winds 15 to 20 kt with gusts to 25 kt. Waves 2 ft.
+Rain.
+.MON...SW winds 20 to 25 kt...becoming NW 15 to 20 kt in the
+afternoon. Gusts up to 35 kt. Waves 2 to 3 ft. A chance of rain. 
+.MON NIGHT...NW winds 15 to 20 kt with gusts to 25 kt. Waves 2 ft. 
+.TUE...N winds 10 to 15 kt. Gusts up to 20 kt in the morning. Waves
+1 to 2 ft. 
+.TUE NIGHT...E winds around 5 kt. Waves flat. 
+.WED...S winds 5 to 10 kt. Waves flat. 
+.THU...SW winds 5 to 10 kt. Waves 1 ft.  
+
+$$
+
