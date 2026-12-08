@@ -1,0 +1,260 @@
+
+000
+FZUS51 KLWX 081812
+CWFLWX
+
+Coastal Waters Forecast
+National Weather Service Baltimore MD/Washington DC
+112 PM EST Tue Dec 8 2026
+
+Tidal Potomac River and Maryland portion of Chesapeake Bay.
+
+Forecasts of wave heights do not include effects of wind direction
+relative to tidal currents. Expect higher waves when winds are
+blowing against the tidal flow.  Waves flat where waters are iced over.
+
+ANZ500-090900-
+112 PM EST Tue Dec 8 2026
+
+.SYNOPSIS FOR THE TIDAL POTOMAC AND MD PORTION OF THE CHESAPEAKE BAY...
+
+High pressure will build overhead through Wednesday. Low pressure 
+will develop and move up off the East Coast Thursday into Friday. 
+Small Craft Advisories will likely be needed late Thursday through 
+early Saturday, with near-gale conditions possible Friday. 
+
+$$
+
+ANZ535-090900-
+Tidal Potomac from Key Bridge to Indian Head-
+112 PM EST Tue Dec 8 2026
+
+.THIS AFTERNOON...SW winds 5 kt. Waves less than 1 ft. 
+.TONIGHT...SW winds around 5 kt. Waves 1 ft. 
+.WED...N winds around 5 kt. Waves 1 ft. 
+.WED NIGHT...Light winds. Waves 1 ft or less. 
+.THU...E winds around 5 kt. Waves 1 ft. 
+.THU NIGHT...N winds around 5 kt. Waves 1 ft. Rain.
+.FRI...NW winds 10 to 15 kt. Waves 1 ft. 
+.SAT...W winds 5 to 10 kt...becoming S. Waves 1 ft.  
+
+$$
+
+ANZ536-090900-
+Tidal Potomac from Indian Head to Cobb Island-
+112 PM EST Tue Dec 8 2026
+
+.THIS AFTERNOON...SW winds 5 kt. Waves less than 1 ft. 
+.TONIGHT...SW winds around 5 kt. Waves 1 ft. 
+.WED...N winds around 5 kt. Waves 1 ft. 
+.WED NIGHT...Light winds. Waves 1 ft or less. 
+.THU...Light winds. Waves 1 ft or less. A chance of rain. 
+.THU NIGHT...NE winds around 5 kt. Waves 1 ft. Rain.
+.FRI...NW winds 10 to 15 kt. Waves 1 to 2 ft. A chance of showers in
+the morning. 
+.SAT...SW winds around 5 kt. Waves 1 ft.  
+
+$$
+
+ANZ537-090900-
+Tidal Potomac from Cobb Island to Smith Point-
+112 PM EST Tue Dec 8 2026
+
+.THIS AFTERNOON...W winds 5 kt. Waves less than 1 ft. 
+.TONIGHT...SW winds 5 to 10 kt. Waves flat. 
+.WED...NW winds 5 kt. Waves flat. 
+.WED NIGHT...E winds around 5 kt. Waves flat. 
+.THU...E winds around 5 kt. Waves flat. 
+.THU NIGHT...E winds around 5 kt...becoming N after midnight. Waves
+flat. Rain.
+.FRI...NW winds 20 to 25 kt. Waves 2 to 3 ft. A chance of showers in
+the morning. 
+.SAT...W winds 10 to 15 kt...becoming SW 5 to 10 kt. Waves 1 to
+2 ft...subsiding to 1 ft or less.  
+
+$$
+
+ANZ530-090900-
+Chesapeake Bay north of Pooles Island-
+112 PM EST Tue Dec 8 2026
+
+.THIS AFTERNOON...SW winds 5 kt. Waves less than 1 ft. 
+.TONIGHT...SW winds 5 kt. Waves less than 1 ft. 
+.WED...NW winds around 5 kt. Waves 1 ft. 
+.WED NIGHT...NE winds around 5 kt. Waves 1 ft or less. 
+.THU...NE winds around 5 kt. Waves 1 ft. 
+.THU NIGHT...N winds 5 to 10 kt. Waves 1 ft. Showers.
+.FRI...NW winds 15 to 20 kt. Waves 2 ft. A chance of showers in the
+morning. 
+.SAT...W winds 10 to 15 kt...becoming SW around 5 kt. Waves 1 ft.  
+
+$$
+
+ANZ531-090900-
+Chesapeake Bay from Pooles Island to Sandy Point-
+112 PM EST Tue Dec 8 2026
+
+.THIS AFTERNOON...SW winds 5 kt. Waves less than 1 ft. 
+.TONIGHT...SW winds 5 kt. Waves less than 1 ft. 
+.WED...NW winds around 5 kt. Waves flat. 
+.WED NIGHT...NE winds around 5 kt. Waves flat. 
+.THU...NE winds around 5 kt. Waves flat. 
+.THU NIGHT...N winds 5 to 10 kt. Waves 1 ft or less. Rain.
+.FRI...NW winds 20 to 25 kt. Waves 2 to 3 ft. A chance of showers in
+the morning. 
+.SAT...W winds 10 to 15 kt...becoming SW 5 to 10 kt. Waves 1 to
+2 ft.  
+
+$$
+
+ANZ538-090900-
+Patapsco River including Baltimore Harbor-
+112 PM EST Tue Dec 8 2026
+
+.THIS AFTERNOON...SW winds 5 kt. Waves flat. 
+.TONIGHT...SW winds 5 kt. Waves flat. 
+.WED...NW winds around 5 kt. Waves flat. 
+.WED NIGHT...NE winds around 5 kt. Waves flat. 
+.THU...E winds around 5 kt. Waves flat. 
+.THU NIGHT...N winds 5 to 10 kt. Waves flat. Rain.
+.FRI...NW winds 10 to 15 kt. Waves 1 to 2 ft. A chance of showers in
+the morning. 
+.SAT...SW winds 5 to 10 kt. Waves 1 ft or less.  
+
+$$
+
+ANZ539-090900-
+Chester River to Queenstown MD-
+112 PM EST Tue Dec 8 2026
+
+.THIS AFTERNOON...SW winds 5 kt. Waves less than 1 ft. 
+.TONIGHT...SW winds 5 to 10 kt. Waves 1 ft. 
+.WED...NW winds 5 kt. Waves flat. 
+.WED NIGHT...E winds 5 kt. Waves flat. 
+.THU...NE winds 5 kt. Waves flat. 
+.THU NIGHT...N winds 5 to 10 kt. Waves 1 ft or less. Rain.
+.FRI...NW winds 20 to 25 kt. Waves 2 to 3 ft. A chance of showers in
+the morning. 
+.SAT...W winds 10 to 15 kt...becoming SW 5 kt. Waves 1 to 2 ft.  
+
+$$
+
+ANZ532-090900-
+Chesapeake Bay from Sandy Point to North Beach-
+112 PM EST Tue Dec 8 2026
+
+.THIS AFTERNOON...SW winds 5 kt. Waves flat. 
+.TONIGHT...SW winds 5 to 10 kt. Waves 1 ft. 
+.WED...N winds 5 kt. Waves less than 1 ft. 
+.WED NIGHT...E winds around 5 kt. Waves flat. 
+.THU...E winds around 5 kt. Waves flat. 
+.THU NIGHT...N winds 5 to 10 kt. Waves 1 ft or less. Rain.
+.FRI...NW winds 20 to 25 kt. Waves 2 to 3 ft. A chance of showers in
+the morning. 
+.SAT...NW winds 15 to 20 kt...becoming SW 5 to 10 kt. Waves 1 to
+2 ft.  
+
+$$
+
+ANZ540-090900-
+Eastern Bay-
+112 PM EST Tue Dec 8 2026
+
+.THIS AFTERNOON...SW winds 5 kt. Waves flat. 
+.TONIGHT...SW winds 5 to 10 kt. Waves 1 ft. 
+.WED...NW winds 5 kt. Waves flat. 
+.WED NIGHT...E winds 5 kt. Waves flat. 
+.THU...NE winds 5 kt. Waves flat. 
+.THU NIGHT...NE winds 5 to 10 kt. Waves 1 ft or less. Rain.
+.FRI...NW winds 20 to 25 kt. Waves 2 ft. A chance of showers in the
+morning. 
+.SAT...W winds 10 to 15 kt...becoming SW 5 to 10 kt. Waves 1 to
+2 ft...subsiding to 1 ft or less.  
+
+$$
+
+ANZ533-090900-
+Chesapeake Bay from North Beach to Drum Point-
+112 PM EST Tue Dec 8 2026
+
+.THIS AFTERNOON...W winds 5 kt. Waves less than 1 ft. 
+.TONIGHT...SW winds 5 to 10 kt. Waves 1 ft. 
+.WED...NW winds 5 kt. Waves less than 1 ft. 
+.WED NIGHT...E winds 5 kt. Waves flat. 
+.THU...E winds around 5 kt. Waves flat. 
+.THU NIGHT...NE winds 5 to 10 kt. Waves 1 ft or less. Rain.
+.FRI...NW winds 20 to 25 kt. Waves 3 ft. A chance of showers in the
+morning. 
+.SAT...NW winds 15 to 20 kt...becoming SW 5 to 10 kt. Waves 1 to
+2 ft.  
+
+$$
+
+ANZ541-090900-
+Choptank River to Cambridge MD and the Little Choptank River-
+112 PM EST Tue Dec 8 2026
+
+.THIS AFTERNOON...W winds 5 kt. Waves flat. 
+.TONIGHT...SW winds 5 to 10 kt. Waves 1 ft. 
+.WED...W winds 5 to 10 kt...becoming N in the afternoon. Waves 1 ft
+or less. 
+.WED NIGHT...E winds 5 kt. Waves flat. 
+.THU...NE winds around 5 kt. Waves flat. 
+.THU NIGHT...NE winds 5 to 10 kt. Waves 1 ft or less. Rain.
+.FRI...NW winds 20 to 25 kt. Waves 2 to 3 ft. A chance of showers in
+the morning. 
+.SAT...NW winds 15 to 20 kt...becoming SW 5 to 10 kt. Waves 1 to
+2 ft.  
+
+$$
+
+ANZ542-090900-
+Patuxent River to Broomes Island MD-
+112 PM EST Tue Dec 8 2026
+
+.THIS AFTERNOON...W winds 5 kt. Waves less than 1 ft. 
+.TONIGHT...SW winds 5 kt. Waves less than 1 ft. 
+.WED...NW winds 5 kt. Waves less than 1 ft. 
+.WED NIGHT...NE winds around 5 kt. Waves 1 ft. 
+.THU...E winds 5 kt. Waves less than 1 ft. 
+.THU NIGHT...NE winds 5 to 10 kt. Waves 1 ft. Rain.
+.FRI...NW winds 15 to 20 kt...diminishing to 10 kt after midnight.
+Waves 1 to 2 ft. A chance of showers in the morning.
+.SAT...W winds 5 to 10 kt...becoming SW. Waves 1 ft.  
+
+$$
+
+ANZ534-090900-
+Chesapeake Bay from Drum Point to Smith Point-
+112 PM EST Tue Dec 8 2026
+
+.THIS AFTERNOON...W winds 5 kt. Waves less than 1 ft. 
+.TONIGHT...SW winds 5 to 10 kt. Waves 1 ft. 
+.WED...W winds 5 to 10 kt...becoming N in the afternoon. Waves 1 ft.
+.WED NIGHT...E winds 5 kt. Waves flat. 
+.THU...E winds around 5 kt. Waves flat. 
+.THU NIGHT...NE winds 5 to 10 kt. Waves 1 ft or less. Rain.
+.FRI...NW winds 25 to 30 kt. Waves 3 ft...building to 4 ft. A chance
+of showers in the morning. 
+.SAT...NW winds 15 to 20 kt...becoming SW 5 to 10 kt. Waves 2 to
+3 ft...subsiding to 1 ft.  
+
+$$
+
+ANZ543-090900-
+Tangier Sound and the inland waters surrounding Bloodsworth Island-
+112 PM EST Tue Dec 8 2026
+
+.THIS AFTERNOON...W winds 5 to 10 kt. Waves 1 ft or less. 
+.TONIGHT...SW winds 5 to 10 kt. Waves 1 ft or less. 
+.WED...W winds 5 to 10 kt...becoming NW late. Waves 1 ft or less. 
+.WED NIGHT...E winds 5 kt. Waves flat. 
+.THU...SE winds around 5 kt. Waves flat. 
+.THU NIGHT...NE winds 5 to 10 kt. Waves flat. Showers.
+.FRI...NW winds 25 to 30 kt. Waves 2 to 3 ft. A chance of showers in
+the morning. 
+.SAT...NW winds 15 to 20 kt...becoming SW 5 to 10 kt. Waves 1 to
+2 ft.  
+
+$$
+
