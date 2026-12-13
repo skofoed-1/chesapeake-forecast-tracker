@@ -1,0 +1,359 @@
+
+000
+FZUS51 KLWX 120626
+CWFLWX
+
+Coastal Waters Forecast
+National Weather Service Baltimore MD/Washington DC
+126 AM EST Sat Dec 12 2026
+
+Tidal Potomac River and Maryland portion of Chesapeake Bay.
+
+Forecasts of wave heights do not include effects of wind direction
+relative to tidal currents. Expect higher waves when winds are
+blowing against the tidal flow.  Waves flat where waters are iced over.
+
+ANZ500-122100-
+126 AM EST Sat Dec 12 2026
+
+.SYNOPSIS FOR THE TIDAL POTOMAC AND MD PORTION OF THE CHESAPEAKE BAY...
+
+High pressure will build overhead today, before progressing 
+offshore for tonight into Sunday. Low pressure will track from the 
+Ohio Valley on Monday into the St. Lawrence Valley on Tuesday. 
+Small Craft Advisories may be needed at times tonight into Sunday, 
+and Gale Warnings may be needed on Monday. 
+
+$$
+
+ANZ535-122100-
+Tidal Potomac from Key Bridge to Indian Head-
+126 AM EST Sat Dec 12 2026
+
+.OVERNIGHT...W winds 5 kt. Waves less than 1 ft. 
+.SAT...SW winds around 5 kt. Waves 1 ft. 
+.SAT NIGHT...S winds 5 kt. Waves less than 1 ft. 
+.SUN...S winds 5 to 10 kt. Waves 1 ft. 
+.SUN NIGHT...SE winds 5 to 10 kt. Waves 1 ft. A chance of rain. 
+.MON...SE winds 10 to 15 kt with gusts to 35 kt. Waves 1 ft. Rain.
+.MON NIGHT...S winds 10 to 15 kt. Gusts up to 30 kt... diminishing
+to 20 kt after midnight. Waves 1 ft. Rain likely. 
+.TUE...SW winds 10 to 15 kt...becoming NW. Waves 1 ft. A chance of
+rain through the day. 
+.WED...NW winds 10 to 15 kt...diminishing to around 5 kt after
+midnight. Waves 1 ft.  
+
+$$
+
+ANZ536-122100-
+Tidal Potomac from Indian Head to Cobb Island-
+126 AM EST Sat Dec 12 2026
+
+...SMALL CRAFT ADVISORY IN EFFECT UNTIL 7 AM EST THIS MORNING...
+
+.OVERNIGHT...NW winds 10 kt. Waves 1 ft. 
+.SAT...W winds around 5 kt. Waves 1 ft. 
+.SAT NIGHT...S winds 5 to 10 kt. Waves 1 ft. 
+.SUN...S winds 5 to 10 kt. Waves 1 ft. 
+.SUN NIGHT...SE winds 10 to 15 kt. Waves 1 ft. A chance of rain. 
+.MON...SE winds 10 to 15 kt...increasing to 20 to 25 kt in the
+afternoon. Gusts up to 30 kt. Waves 2 to 3 ft. Rain.
+.MON NIGHT...S winds 15 to 20 kt. Gusts up to 30 kt in the evening.
+Waves 2 ft. A chance of rain. 
+.TUE...SW winds 10 to 15 kt...becoming NW 15 to 20 kt. Waves 1 to
+2 ft. A chance of rain. 
+.WED...NW winds 10 to 15 kt...diminishing to around 5 kt. Waves 1 to
+2 ft.  
+
+$$
+
+ANZ537-122100-
+Tidal Potomac from Cobb Island to Smith Point-
+126 AM EST Sat Dec 12 2026
+
+...SMALL CRAFT ADVISORY IN EFFECT UNTIL 7 AM EST THIS MORNING...
+
+.OVERNIGHT...NW winds 15 kt with gusts to 20 kt. Waves 2 ft. 
+.SAT...NW winds 5 to 10 kt...becoming SW late. Waves 1 ft. 
+.SAT NIGHT...S winds 5 to 10 kt. Waves 1 ft. 
+.SUN...S winds 5 to 10 kt. Waves 1 ft. 
+.SUN NIGHT...SE winds 10 to 15 kt with gusts to 20 kt. Waves 1 to
+2 ft. A chance of rain. 
+.MON...SE winds 15 to 20 kt with gusts to 30 kt... increasing to
+25 to 30 kt in the afternoon. Waves 3 ft. Rain.
+.MON NIGHT...S winds 25 to 30 kt...becoming SW 15 to 20 kt after
+midnight. Waves 4 ft...subsiding to 2 ft after midnight. A chance of
+rain. 
+.TUE...SW winds 10 to 15 kt...becoming NW 15 to 20 kt. Waves 1 to
+2 ft...building to 3 ft after midnight. A chance of rain through the
+night. 
+.WED...NW winds 15 to 20 kt...diminishing to 5 to 10 kt. Waves 2 to
+3 ft...subsiding to 1 ft after midnight.  
+
+$$
+
+ANZ530-122100-
+Chesapeake Bay north of Pooles Island-
+126 AM EST Sat Dec 12 2026
+
+...SMALL CRAFT ADVISORY IN EFFECT UNTIL 7 AM EST THIS MORNING...
+
+.OVERNIGHT...NW winds 15 kt with gusts to 20 kt. Waves 1 ft. 
+.SAT...W winds 5 to 10 kt. Waves 1 ft. 
+.SAT NIGHT...S winds 5 to 10 kt. Waves 1 ft. 
+.SUN...S winds 5 to 10 kt. Waves 1 ft. 
+.SUN NIGHT...SE winds 5 to 10 kt. Waves 1 ft. A chance of rain. 
+.MON...SE winds 10 to 15 kt...increasing to 20 to 25 kt in the
+afternoon. Gusts up to 30 kt. Waves 1 to 2 ft. Rain.
+.MON NIGHT...S winds 20 to 25 kt with gusts to 30 kt. Waves 2 ft.
+Rain.
+.TUE...SW winds 15 to 20 kt...becoming NW. Waves 1 to 2 ft. A chance
+of rain. 
+.WED...W winds 15 to 20 kt...becoming NW 5 to 10 kt after midnight.
+Waves 1 to 2 ft.  
+
+$$
+
+ANZ531-122100-
+Chesapeake Bay from Pooles Island to Sandy Point-
+126 AM EST Sat Dec 12 2026
+
+...SMALL CRAFT ADVISORY IN EFFECT UNTIL 7 AM EST THIS MORNING...
+
+.OVERNIGHT...NW winds 15 to 20 kt with gusts to 25 kt. Waves 2 ft. 
+.SAT...NW winds 10 to 15 kt with gusts to 20 kt... becoming SW 5 kt
+in the afternoon. Waves 1 to 2 ft. 
+.SAT NIGHT...S winds 5 to 10 kt. Waves 1 ft. 
+.SUN...S winds 10 to 15 kt. Waves 1 to 2 ft. 
+.SUN NIGHT...S winds 10 to 15 kt. Waves 1 ft. A chance of rain. 
+.MON...SE winds 20 to 25 kt. Gusts up to 25 kt... increasing to
+35 kt in the afternoon. Waves 2 ft...building to 4 ft in the
+afternoon. Rain.
+.MON NIGHT...S winds 25 to 30 kt...diminishing to 15 to 20 kt after
+midnight. Waves 3 ft. Rain.
+.TUE...SW winds 10 to 15 kt...becoming NW 20 to 25 kt. Waves 2 to
+3 ft. A chance of rain. 
+.WED...W winds 20 to 25 kt...becoming NW 5 to 10 kt after midnight.
+Waves 2 to 3 ft...subsiding to 1 ft after midnight.  
+
+$$
+
+ANZ538-122100-
+Patapsco River including Baltimore Harbor-
+126 AM EST Sat Dec 12 2026
+
+...SMALL CRAFT ADVISORY IN EFFECT UNTIL 7 AM EST THIS MORNING...
+
+.OVERNIGHT...NW winds 10 kt with gusts to 20 kt. Waves 1 ft. 
+.SAT...W winds 5 to 10 kt. Waves 1 ft or less. 
+.SAT NIGHT...S winds 5 kt. Waves flat. 
+.SUN...S winds 5 to 10 kt. Waves 1 ft. 
+.SUN NIGHT...S winds 5 to 10 kt. Waves 1 ft. A chance of rain. 
+.MON...SE winds 15 to 20 kt with gusts to 30 kt. Waves 2 ft. Rain.
+.MON NIGHT...S winds 15 to 20 kt with gusts to 30 kt... becoming SW
+10 kt with gusts to 20 kt after midnight. Waves 1 to 2 ft. Rain.
+.TUE...W winds 10 to 15 kt...becoming NW after midnight. Waves 1 ft.
+A chance of rain through the day. 
+.WED...W winds 10 to 15 kt...diminishing to 5 kt after midnight.
+Waves 1 to 2 ft.  
+
+$$
+
+ANZ539-122100-
+Chester River to Queenstown MD-
+126 AM EST Sat Dec 12 2026
+
+...SMALL CRAFT ADVISORY IN EFFECT UNTIL 7 AM EST THIS MORNING...
+
+.OVERNIGHT...NW winds 15 kt with gusts to 25 kt. Waves 2 to 3 ft. 
+.SAT...W winds 5 to 10 kt with gusts to 20 kt... becoming SW late.
+Waves 1 to 2 ft. 
+.SAT NIGHT...S winds 5 to 10 kt. Waves 1 ft. 
+.SUN...S winds 5 to 10 kt. Waves 1 ft. 
+.SUN NIGHT...S winds 5 to 10 kt. Waves 1 ft. A chance of rain. 
+.MON...SE winds 10 to 15 kt...increasing to 20 to 25 kt in the
+afternoon. Gusts up to 30 kt. Waves 2 ft. Rain.
+.MON NIGHT...S winds 20 to 25 kt with gusts to 30 kt... diminishing
+to 15 kt with gusts to 20 kt after midnight. Waves 2 to 3 ft. Rain.
+.TUE...SW winds 10 to 15 kt...becoming NW 15 to 20 kt. Waves 2 to
+3 ft. A chance of rain. 
+.WED...NW winds 15 to 20 kt...diminishing to 5 to 10 kt after
+midnight. Waves 2 to 3 ft...subsiding to 1 ft after midnight.  
+
+$$
+
+ANZ532-122100-
+Chesapeake Bay from Sandy Point to North Beach-
+126 AM EST Sat Dec 12 2026
+
+...SMALL CRAFT ADVISORY IN EFFECT UNTIL 7 AM EST THIS MORNING...
+
+.OVERNIGHT...NW winds 15 to 20 kt with gusts to 25 kt. Waves 2 ft. 
+.SAT...NW winds 10 to 15 kt...becoming SW 5 kt in the afternoon.
+Waves 1 to 2 ft. 
+.SAT NIGHT...S winds 5 to 10 kt. Waves 1 ft. 
+.SUN...S winds 10 to 15 kt. Waves 1 to 2 ft. 
+.SUN NIGHT...S winds 10 to 15 kt with gusts to 20 kt. Waves 1 to
+2 ft. A chance of rain. 
+.MON...SE winds 15 to 20 kt with gusts to 25 kt... increasing to
+25 to 30 kt in the afternoon. Waves 3 ft. Rain.
+.MON NIGHT...S winds 25 to 30 kt...diminishing to 15 kt with gusts
+to 20 kt after midnight. Waves 5 ft...subsiding to 3 ft after
+midnight. Rain likely. 
+.TUE...SW winds 15 kt...becoming W in the afternoon, then becoming
+NW 20 to 25 kt. Waves 2 to 3 ft. A chance of rain. 
+.WED...NW winds 20 to 25 kt...diminishing to 10 to 15 kt after
+midnight. Waves 2 to 3 ft...subsiding to 1 ft after midnight.  
+
+$$
+
+ANZ540-122100-
+Eastern Bay-
+126 AM EST Sat Dec 12 2026
+
+...SMALL CRAFT ADVISORY IN EFFECT UNTIL 7 AM EST THIS MORNING...
+
+.OVERNIGHT...NW winds 15 to 20 kt with gusts to 25 kt. Waves 2 ft. 
+.SAT...NW winds 10 to 15 kt with gusts to 20 kt... becoming SW 5 kt
+in the afternoon. Waves 1 ft or less. 
+.SAT NIGHT...S winds 5 to 10 kt. Waves 1 ft. 
+.SUN...S winds 10 kt. Waves 1 ft. 
+.SUN NIGHT...S winds 10 to 15 kt with gusts to 20 kt. Waves 1 ft. A
+chance of rain. 
+.MON...SE winds 20 to 25 kt. Gusts up to 25 kt... increasing to
+35 kt in the afternoon. Waves 2 ft. Rain.
+.MON NIGHT...S winds 20 to 25 kt with gusts to 30 kt... diminishing
+to 15 kt with gusts to 20 kt after midnight. Waves 2 ft. Rain
+likely. 
+.TUE...SW winds 10 to 15 kt...becoming NW 20 to 25 kt. Waves 1 to
+2 ft. A chance of rain. 
+.WED...W winds 20 to 25 kt...becoming NW 10 to 15 kt. Waves 1 to
+2 ft.  
+
+$$
+
+ANZ533-122100-
+Chesapeake Bay from North Beach to Drum Point-
+126 AM EST Sat Dec 12 2026
+
+...SMALL CRAFT ADVISORY IN EFFECT UNTIL 7 AM EST THIS MORNING...
+
+.OVERNIGHT...NW winds 15 to 20 kt with gusts to 25 kt. Waves 2 to
+3 ft. 
+.SAT...NW winds 10 to 15 kt with gusts to 20 kt... becoming SW 5 kt
+in the afternoon. Waves 1 to 2 ft. 
+.SAT NIGHT...S winds 5 to 10 kt. Waves 1 ft. 
+.SUN...S winds 10 kt. Waves 1 ft. 
+.SUN NIGHT...S winds 10 to 15 kt with gusts to 20 kt. Waves 2 ft. A
+chance of rain. 
+.MON...SE winds 25 to 30 kt. Gusts up to 30 kt in the morning. Waves
+3 ft...building to 5 ft in the afternoon. Rain.
+.MON NIGHT...S winds 25 to 30 kt...diminishing to 15 to 20 kt after
+midnight. Waves 5 ft...subsiding to 3 ft after midnight. Rain
+likely. 
+.TUE...SW winds 15 kt...becoming W in the afternoon, then becoming
+NW 20 to 25 kt. Waves 2 to 3 ft. A chance of rain. 
+.WED...W winds 20 to 25 kt...becoming NW 10 to 15 kt. Waves 2 to
+3 ft...subsiding to 1 ft after midnight.  
+
+$$
+
+ANZ541-122100-
+Choptank River to Cambridge MD and the Little Choptank River-
+126 AM EST Sat Dec 12 2026
+
+...SMALL CRAFT ADVISORY IN EFFECT UNTIL 7 AM EST THIS MORNING...
+
+.OVERNIGHT...NW winds 20 kt with gusts to 25 kt. Waves 2 ft. 
+.SAT...NW winds 10 to 15 kt with gusts to 20 kt... becoming SW
+around 5 kt in the afternoon. Waves 1 to 2 ft.
+.SAT NIGHT...S winds 5 to 10 kt. Waves 1 ft. 
+.SUN...S winds 10 to 15 kt. Waves 1 ft. 
+.SUN NIGHT...S winds 10 to 15 kt with gusts to 20 kt. Waves 1 ft. A
+chance of rain. 
+.MON...SE winds 15 to 20 kt with gusts to 30 kt... increasing to
+25 to 30 kt in the afternoon. Waves 2 to 3 ft. Rain.
+.MON NIGHT...S winds 25 to 30 kt...diminishing to 15 to 20 kt after
+midnight. Waves 2 to 3 ft. Rain likely. 
+.TUE...SW winds 15 to 20 kt...becoming NW 20 to 25 kt. Waves 2 to
+3 ft. A chance of rain. 
+.WED...NW winds 20 to 25 kt...diminishing to 10 to 15 kt. Waves 2 to
+3 ft...subsiding to 1 ft after midnight.  
+
+$$
+
+ANZ542-122100-
+Patuxent River to Broomes Island MD-
+126 AM EST Sat Dec 12 2026
+
+...SMALL CRAFT ADVISORY IN EFFECT UNTIL 7 AM EST THIS MORNING...
+
+.OVERNIGHT...NW winds 10 kt with gusts to 20 kt. Waves 1 ft. 
+.SAT...W winds 5 to 10 kt. Waves 1 ft. 
+.SAT NIGHT...S winds 5 kt. Waves less than 1 ft. 
+.SUN...S winds 5 to 10 kt. Waves 1 ft. 
+.SUN NIGHT...S winds 5 to 10 kt with gusts to 20 kt. Waves 1 ft. A
+chance of rain. 
+.MON...SE winds 10 to 15 kt...increasing to 20 to 25 kt in the
+afternoon. Gusts up to 35 kt. Waves 1 to 2 ft. Rain.
+.MON NIGHT...S winds 15 to 20 kt with gusts to 30 kt... diminishing
+to 10 kt with gusts to 20 kt after midnight. Waves 1 to 2 ft. A
+chance of rain. 
+.TUE...SW winds 10 kt...becoming NW. Waves 1 ft. A chance of rain. 
+.WED...NW winds 10 to 15 kt...diminishing to 5 kt after midnight.
+Waves 1 ft.  
+
+$$
+
+ANZ534-122100-
+Chesapeake Bay from Drum Point to Smith Point-
+126 AM EST Sat Dec 12 2026
+
+...SMALL CRAFT ADVISORY IN EFFECT UNTIL 7 AM EST THIS MORNING...
+
+.OVERNIGHT...NW winds 20 kt with gusts to 25 kt. Waves 3 ft. 
+.SAT...NW winds 10 to 15 kt with gusts to 20 kt... becoming SW
+around 5 kt late. Waves 3 ft...subsiding to 1 ft in the afternoon. 
+.SAT NIGHT...S winds 5 to 10 kt. Waves 1 ft. 
+.SUN...S winds 10 kt. Waves 1 to 2 ft. 
+.SUN NIGHT...S winds 10 to 15 kt with gusts to 20 kt. Waves 2 ft. A
+chance of rain. 
+.MON...SE winds 25 to 30 kt. Gusts up to 30 kt... increasing to
+45 kt in the afternoon. Waves 4 ft...building to 6 ft in the
+afternoon. Rain.
+.MON NIGHT...S winds 25 to 30 kt...diminishing to 15 to 20 kt after
+midnight. Waves 6 ft...subsiding to 3 ft after midnight. A chance of
+rain. 
+.TUE...SW winds 15 kt...becoming W in the afternoon, then becoming
+NW 20 to 25 kt. Waves 2 to 3 ft... building to 4 ft after midnight.
+A chance of rain. 
+.WED...NW winds 20 to 25 kt...diminishing to 10 to 15 kt after
+midnight. Waves 3 ft...subsiding to 2 ft after midnight.  
+
+$$
+
+ANZ543-122100-
+Tangier Sound and the inland waters surrounding Bloodsworth Island-
+126 AM EST Sat Dec 12 2026
+
+...SMALL CRAFT ADVISORY IN EFFECT UNTIL 7 AM EST THIS MORNING...
+
+.OVERNIGHT...NW winds 20 to 25 kt with gusts to 30 kt. Waves 2 ft. 
+.SAT...NW winds 10 to 15 kt with gusts to 20 kt... becoming SW 5 kt
+late. Waves 1 to 2 ft. 
+.SAT NIGHT...S winds 5 to 10 kt. Waves 1 ft. 
+.SUN...S winds 10 kt. Waves 1 ft. 
+.SUN NIGHT...SE winds 10 to 15 kt with gusts to 20 kt. Waves 1 ft. A
+chance of rain. 
+.MON...SE winds 25 to 30 kt. Gusts up to 30 kt... increasing to
+45 kt in the afternoon. Waves 2 to 3 ft. Rain.
+.MON NIGHT...S winds 25 to 30 kt...diminishing to 15 to 20 kt with
+gusts to 25 kt after midnight. Waves 4 ft... subsiding to 2 ft after
+midnight. Rain likely. 
+.TUE...SW winds 15 to 20 kt...becoming NW 25 to 30 kt. Waves 2 to
+3 ft. A chance of rain. 
+.WED...NW winds 20 to 25 kt...diminishing to 10 to 15 kt after
+midnight. Waves 2 to 3 ft...subsiding to 1 ft after midnight.  
+
+$$
+
