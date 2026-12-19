@@ -1,0 +1,302 @@
+
+000
+FZUS51 KLWX 182357
+CWFLWX
+
+Coastal Waters Forecast
+National Weather Service Baltimore MD/Washington DC
+657 PM EST Fri Dec 18 2026
+
+Tidal Potomac River and Maryland portion of Chesapeake Bay.
+
+Forecasts of wave heights do not include effects of wind direction
+relative to tidal currents. Expect higher waves when winds are
+blowing against the tidal flow.  Waves flat where waters are iced over.
+
+ANZ500-190900-
+657 PM EST Fri Dec 18 2026
+
+.SYNOPSIS FOR THE TIDAL POTOMAC AND MD PORTION OF THE CHESAPEAKE BAY...
+
+A cold front will cross the waters this evening. High pressure 
+builds toward the area this weekend. A backdoor front may briefly 
+enter the area Monday before high pressure expands northward 
+Tuesday. Small Craft Advisories are possible for portions of the 
+waters Saturday night and Sunday night. 
+
+$$
+
+ANZ535-190900-
+Tidal Potomac from Key Bridge to Indian Head-
+657 PM EST Fri Dec 18 2026
+
+.TONIGHT...NW winds 5 kt. Waves less than 1 ft. 
+.SAT...NW winds 5 to 10 kt. Waves 1 ft. 
+.SAT NIGHT...NW winds around 5 kt. Waves 1 ft. 
+.SUN...SW winds around 5 kt. Waves 1 ft. 
+.SUN NIGHT...SW winds 5 to 10 kt. Waves 1 ft. 
+.MON...W winds around 5 kt. Waves 1 ft. 
+.MON NIGHT...N winds around 5 kt. Waves 1 ft or less. 
+.TUE...SE winds around 5 kt. Waves 1 ft. 
+.WED...SE winds 15 to 20 kt. Waves 1 to 2 ft. A chance of rain in
+the morning, then rain.  
+
+$$
+
+ANZ536-190900-
+Tidal Potomac from Indian Head to Cobb Island-
+657 PM EST Fri Dec 18 2026
+
+.TONIGHT...N winds 10 kt. Waves 1 ft. 
+.SAT...N winds 5 to 10 kt. Waves 1 ft. 
+.SAT NIGHT...NW winds 5 to 10 kt. Waves 1 ft. 
+.SUN...SW winds 5 to 10 kt. Waves 1 ft. 
+.SUN NIGHT...SW winds 10 to 15 kt. Waves 1 ft. 
+.MON...W winds around 5 kt. Waves 1 ft. 
+.MON NIGHT...NE winds around 5 kt. Waves 1 ft or less. 
+.TUE...SE winds 5 to 10 kt. Waves 1 ft. 
+.WED...SE winds 20 to 25 kt. Waves 2 to 3 ft. A chance of rain in
+the morning, then rain.  
+
+$$
+
+ANZ537-190900-
+Tidal Potomac from Cobb Island to Smith Point-
+657 PM EST Fri Dec 18 2026
+
+...SMALL CRAFT ADVISORY IN EFFECT UNTIL 3 AM EST SATURDAY...
+
+.TONIGHT...N winds 10 kt with gusts to 20 kt. Waves 1 ft. 
+.SAT...N winds 10 kt. Waves 1 ft. 
+.SAT NIGHT...NW winds 10 to 15 kt with gusts to 20 kt. Waves 2 ft. 
+.SUN...W winds 5 to 10 kt. Waves 1 ft. 
+.SUN NIGHT...SW winds 10 to 15 kt with gusts to 20 kt. Waves 1 ft. 
+.MON...W winds 5 to 10 kt. Waves 1 ft or less. 
+.MON NIGHT...NE winds around 5 kt. Waves flat. 
+.TUE...SE winds 5 to 10 kt. Waves 1 ft. 
+.WED...SE winds 25 to 30 kt. Waves 2 to 3 ft... building to 4 ft. A
+chance of rain in the morning, then rain.  
+
+$$
+
+ANZ530-190900-
+Chesapeake Bay north of Pooles Island-
+657 PM EST Fri Dec 18 2026
+
+...SMALL CRAFT ADVISORY IN EFFECT UNTIL 11 PM EST THIS EVENING...
+
+.TONIGHT...NW winds 10 kt with gusts to 20 kt. Waves 1 ft. 
+.SAT...NW winds 5 to 10 kt. Waves 1 ft. 
+.SAT NIGHT...NW winds 5 to 10 kt. Waves 1 ft. 
+.SUN...W winds 5 to 10 kt. Waves 1 ft. 
+.SUN NIGHT...SW winds 5 to 10 kt. Waves 1 ft. 
+.MON...W winds 5 to 10 kt. Waves 1 ft. 
+.MON NIGHT...NW winds around 5 kt. Waves flat. 
+.TUE...SE winds 5 kt. Waves less than 1 ft. 
+.WED...SE winds 25 to 30 kt. Waves 1 to 2 ft... building to 3 ft
+after midnight. A chance of rain in the morning, then rain.  
+
+$$
+
+ANZ531-190900-
+Chesapeake Bay from Pooles Island to Sandy Point-
+657 PM EST Fri Dec 18 2026
+
+...SMALL CRAFT ADVISORY IN EFFECT UNTIL 11 PM EST THIS EVENING...
+
+.TONIGHT...NW winds 10 to 15 kt with gusts to 20 kt. Waves 1 to
+2 ft. 
+.SAT...NW winds 5 to 10 kt. Waves 1 ft. 
+.SAT NIGHT...NW winds 5 to 10 kt. Waves 1 ft. 
+.SUN...W winds 5 to 10 kt. Waves 1 ft. 
+.SUN NIGHT...SW winds 10 to 15 kt with gusts to 20 kt. Waves 1 to
+2 ft. 
+.MON...W winds 5 to 10 kt. Waves 1 ft. 
+.MON NIGHT...N winds around 5 kt. Waves 1 ft or less. 
+.TUE...SE winds 5 to 10 kt. Waves 1 ft. 
+.WED...S winds 25 to 30 kt. Waves 2 to 3 ft...building to 4 ft. A
+chance of rain in the morning, then rain.  
+
+$$
+
+ANZ538-190900-
+Patapsco River including Baltimore Harbor-
+657 PM EST Fri Dec 18 2026
+
+...SMALL CRAFT ADVISORY IN EFFECT UNTIL 11 PM EST THIS EVENING...
+
+.TONIGHT...NW winds 5 to 10 kt. Gusts up to 20 kt until early
+morning. Waves 1 ft or less. 
+.SAT...NW winds 5 to 10 kt. Waves 1 ft or less. 
+.SAT NIGHT...NW winds 5 to 10 kt. Waves flat. 
+.SUN...SW winds 5 to 10 kt. Waves 1 ft or less. 
+.SUN NIGHT...SW winds 5 to 10 kt. Waves 1 ft. 
+.MON...W winds 5 to 10 kt. Waves 1 ft. 
+.MON NIGHT...N winds around 5 kt. Waves flat. 
+.TUE...SE winds 5 to 10 kt. Waves 1 ft or less. 
+.WED...SE winds 5 to 10 kt...becoming S 20 to 25 kt. Waves 1 to
+2 ft. A chance of rain in the morning, then rain.  
+
+$$
+
+ANZ539-190900-
+Chester River to Queenstown MD-
+657 PM EST Fri Dec 18 2026
+
+...SMALL CRAFT ADVISORY IN EFFECT UNTIL 11 PM EST THIS EVENING...
+
+.TONIGHT...NW winds 10 to 15 kt with gusts to 20 kt. Waves 1 to
+2 ft. 
+.SAT...NW winds 10 kt. Waves 1 ft. 
+.SAT NIGHT...NW winds 5 to 10 kt. Waves 1 ft. 
+.SUN...W winds 5 to 10 kt. Waves 1 ft. 
+.SUN NIGHT...SW winds 10 to 15 kt. Waves 1 ft. 
+.MON...W winds 5 to 10 kt. Waves 1 ft. 
+.MON NIGHT...N winds around 5 kt. Waves 1 ft or less. 
+.TUE...SE winds 5 to 10 kt. Waves 1 ft. 
+.WED...S winds 15 to 20 kt...increasing to 25 to 30 kt. Waves 2 to
+3 ft. A chance of rain in the morning, then rain.  
+
+$$
+
+ANZ532-190900-
+Chesapeake Bay from Sandy Point to North Beach-
+657 PM EST Fri Dec 18 2026
+
+...SMALL CRAFT ADVISORY IN EFFECT UNTIL 3 AM EST SATURDAY...
+
+.TONIGHT...NW winds 10 to 15 kt with gusts to 20 kt. Waves 1 to
+2 ft. 
+.SAT...NW winds 5 to 10 kt. Waves 1 ft. 
+.SAT NIGHT...NW winds 10 to 15 kt. Waves 1 ft. 
+.SUN...SW winds 10 to 15 kt. Waves 1 ft. 
+.SUN NIGHT...SW winds 10 to 15 kt. Waves 2 ft. 
+.MON...W winds 5 to 10 kt. Waves 1 ft. 
+.MON NIGHT...N winds 5 to 10 kt. Waves flat. 
+.TUE...SE winds 5 to 10 kt. Waves 1 ft. 
+.WED...S winds 25 to 30 kt. Waves 3 ft...building to 5 ft. A chance
+of rain in the morning, then rain.  
+
+$$
+
+ANZ540-190900-
+Eastern Bay-
+657 PM EST Fri Dec 18 2026
+
+...SMALL CRAFT ADVISORY IN EFFECT UNTIL 3 AM EST SATURDAY...
+
+.TONIGHT...NW winds 10 to 15 kt with gusts to 20 kt. Waves 1 ft. 
+.SAT...N winds 5 to 10 kt. Waves 1 ft. 
+.SAT NIGHT...NW winds 10 kt. Waves 1 ft. 
+.SUN...W winds 5 to 10 kt. Waves 1 ft. 
+.SUN NIGHT...SW winds 10 to 15 kt with gusts to 20 kt. Waves 1 ft. 
+.MON...W winds 5 to 10 kt. Waves 1 ft. 
+.MON NIGHT...N winds around 5 kt. Waves flat. 
+.TUE...SE winds 5 to 10 kt. Waves 1 ft. 
+.WED...S winds 25 to 30 kt. Waves 2 to 3 ft. A chance of rain in the
+morning, then rain.  
+
+$$
+
+ANZ533-190900-
+Chesapeake Bay from North Beach to Drum Point-
+657 PM EST Fri Dec 18 2026
+
+...SMALL CRAFT ADVISORY IN EFFECT UNTIL 3 AM EST SATURDAY...
+
+.TONIGHT...NW winds 15 kt with gusts to 20 kt. Waves 2 ft. 
+.SAT...N winds 10 to 15 kt. Waves 1 ft. 
+.SAT NIGHT...NW winds 10 to 15 kt with gusts to 20 kt. Waves 2 ft. 
+.SUN...W winds 10 to 15 kt. Waves 1 ft. 
+.SUN NIGHT...SW winds 10 to 15 kt with gusts to 20 kt. Waves 2 ft. 
+.MON...W winds 5 to 10 kt. Waves 1 ft. 
+.MON NIGHT...NW winds 5 kt...becoming NE after midnight. Waves 1 ft
+or less. 
+.TUE...SE winds 10 to 15 kt. Waves 1 ft. 
+.WED...S winds 25 to 35 kt. Waves 3 ft...building to 5 ft. A chance
+of rain in the morning, then rain.  
+
+$$
+
+ANZ541-190900-
+Choptank River to Cambridge MD and the Little Choptank River-
+657 PM EST Fri Dec 18 2026
+
+...SMALL CRAFT ADVISORY IN EFFECT UNTIL 3 AM EST SATURDAY...
+
+.TONIGHT...NW winds 10 to 15 kt with gusts to 20 kt. Waves 1 to
+2 ft. 
+.SAT...N winds 5 to 10 kt. Waves 1 ft. 
+.SAT NIGHT...NW winds 10 to 15 kt with gusts to 20 kt. Waves 1 ft. 
+.SUN...W winds 5 to 10 kt. Waves 1 ft. 
+.SUN NIGHT...SW winds 10 to 15 kt with gusts to 20 kt. Waves 2 ft. 
+.MON...W winds 5 to 10 kt. Waves 1 ft. 
+.MON NIGHT...N winds 5 kt. Waves flat. 
+.TUE...SE winds 10 to 15 kt. Waves 1 ft. 
+.WED...S winds 25 to 30 kt. Waves 2 to 3 ft. A chance of rain in the
+morning, then rain.  
+
+$$
+
+ANZ542-190900-
+Patuxent River to Broomes Island MD-
+657 PM EST Fri Dec 18 2026
+
+...SMALL CRAFT ADVISORY IN EFFECT UNTIL 3 AM EST SATURDAY...
+
+.TONIGHT...NW winds 5 to 10 kt with gusts to 20 kt. Waves 1 ft. 
+.SAT...N winds 5 to 10 kt. Waves 1 ft. 
+.SAT NIGHT...NW winds 5 to 10 kt. Waves 1 ft. 
+.SUN...SW winds 5 to 10 kt. Waves 1 ft. 
+.SUN NIGHT...SW winds 5 to 10 kt. Waves 1 ft. 
+.MON...W winds around 5 kt. Waves 1 ft. 
+.MON NIGHT...N winds around 5 kt. Waves 1 ft. 
+.TUE...SE winds 5 to 10 kt. Waves 1 ft. 
+.WED...S winds 15 to 20 kt. Waves 1 to 2 ft. A chance of rain in the
+morning, then rain.  
+
+$$
+
+ANZ534-190900-
+Chesapeake Bay from Drum Point to Smith Point-
+657 PM EST Fri Dec 18 2026
+
+...SMALL CRAFT ADVISORY IN EFFECT UNTIL 3 AM EST SATURDAY...
+
+.TONIGHT...NW winds 10 to 15 kt with gusts to 20 kt. Waves 1 to
+2 ft. 
+.SAT...N winds 10 to 15 kt. Waves 2 ft. 
+.SAT NIGHT...NW winds 15 to 20 kt. Waves 2 ft. 
+.SUN...W winds 10 to 15 kt...becoming SW in the afternoon. Waves
+1 to 2 ft. 
+.SUN NIGHT...SW winds 15 to 20 kt. Waves 2 ft. 
+.MON...W winds 5 to 10 kt. Waves 1 to 2 ft. 
+.MON NIGHT...NW winds 5 kt...becoming NE after midnight. Waves 1 ft.
+.TUE...SE winds 10 to 15 kt. Waves 1 to 2 ft. 
+.WED...S winds 25 to 35 kt. Waves 4 ft...building to 6 ft. A chance
+of rain in the morning, then rain.  
+
+$$
+
+ANZ543-190900-
+Tangier Sound and the inland waters surrounding Bloodsworth Island-
+657 PM EST Fri Dec 18 2026
+
+...SMALL CRAFT ADVISORY IN EFFECT UNTIL 3 AM EST SATURDAY...
+
+.TONIGHT...N winds 10 to 15 kt with gusts to 20 kt. Waves 1 ft. 
+.SAT...N winds 10 to 15 kt. Waves 1 ft. 
+.SAT NIGHT...N winds 10 to 15 kt with gusts to 20 kt. Waves 1 to
+2 ft. 
+.SUN...NW winds 10 to 15 kt...becoming SW in the afternoon. Waves
+1 ft. 
+.SUN NIGHT...SW winds 15 to 20 kt. Waves 2 ft. 
+.MON...W winds 10 to 15 kt. Waves 1 ft. 
+.MON NIGHT...N winds 5 to 10 kt. Waves flat. 
+.TUE...SE winds 10 to 15 kt. Waves 1 ft. 
+.WED...S winds 30 to 35 kt. Waves 2 to 3 ft...building to 4 ft after
+midnight. A chance of rain through the day, then rain through the
+night.  
+
+$$
+
